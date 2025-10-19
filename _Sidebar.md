@@ -1,5 +1,4 @@
 ## 📘 Navigation
-
 * [[Home]]
 * [[RUT955 Setup and Configuration]]
 * [[Static IP Configuration Guide]]
