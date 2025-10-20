@@ -1,1 +1,1 @@
-_Last updated: {{ page.date }} • Maintainer: [[About Me]] • Repository: [[Home]]_
+_Last updated: October 2025 • Maintainer: [[About Me]] • [Back to Home](Home)_
