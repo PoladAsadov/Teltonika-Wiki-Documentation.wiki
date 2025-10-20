@@ -47,6 +47,9 @@ This page defines how all Teltonika Wiki demo pages should be written and format
 Use descriptive commit messages when editing Wiki pages:
 
 
+## 🧩 Commit Convention
+Use descriptive commit messages when editing Wiki pages:
+
 docs(RUT955): add APN and failover section
 docs(LTE): update troubleshooting table
 docs(style): update visual standards
