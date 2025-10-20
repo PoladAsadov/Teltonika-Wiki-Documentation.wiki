@@ -9,7 +9,8 @@
   - Lease time: `12h`  
   - DNS servers: `1.1.1.1, 8.8.8.8`  
   - Save  
-  _Screenshot: DHCP server block_
+  _Screenshot: 
+<img width="657" height="302" alt="image" src="https://github.com/user-attachments/assets/4853abe9-f159-4847-bfdc-6edb06b81261" />
 
 ## Reservations
 - Add static leases for printers/servers as in the static guide.
