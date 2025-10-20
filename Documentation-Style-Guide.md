@@ -42,9 +42,6 @@ This page defines how all Teltonika Wiki demo pages should be written and format
 
 ---
 
-##  Commit Convention
-
-Use descriptive commit messages when editing Wiki pages:
 
 
 ## 🧩 Commit Convention
